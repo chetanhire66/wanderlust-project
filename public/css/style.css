@@ -1,0 +1,18 @@
+body{
+    background-color:#f8f9fa;
+}
+
+.card-img-top{
+    height: 250px;
+    object-fit: cover;
+}
+
+.card{
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card:hover{
+    transform: scale(1.03);
+    transition: 0.3s;
+}

@@ -1,0 +1,59 @@
+<% layout("/layouts/boilerplate.ejs") %>
+
+<h1>Create New Listing</h1>
+
+<form action="/listings" method="POST">
+
+    <div class="mb-3">
+        <input
+            class="form-control"
+            name="listing[title]"
+            placeholder="Title"
+        >
+    </div>
+
+    <div class="mb-3">
+        <textarea
+            class="form-control"
+            name="listing[description]"
+            placeholder="Description"
+        ></textarea>
+    </div>
+
+    <div class="mb-3">
+        <input
+            class="form-control"
+            name="listing[image]"
+            placeholder="Image URL"
+        >
+    </div>
+
+    <div class="mb-3">
+        <input
+            class="form-control"
+            name="listing[price]"
+            placeholder="Price"
+        >
+    </div>
+
+    <div class="mb-3">
+        <input
+            class="form-control"
+            name="listing[location]"
+            placeholder="Location"
+        >
+    </div>
+
+    <div class="mb-3">
+        <input
+            class="form-control"
+            name="listing[country]"
+            placeholder="Country"
+        >
+    </div>
+
+    <button class="btn btn-primary">
+        Create
+    </button>
+
+</form>
